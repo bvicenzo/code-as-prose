@@ -86,6 +86,8 @@ Vicenzo/Style/MultilineMethodCallParentheses:
   Enabled: true
   AllowedMethods:
     - to
+    - not_to
+    - to_not
 
 ##### VICENZO/RSPEC #####
 
